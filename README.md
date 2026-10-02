@@ -58,7 +58,7 @@ pnpm -v
 3. Clone the repository
 
 ```bash
-git clone https://github.com/yourusername/todo-list-web.git
+git clone https://github.com/Jav4Script/todo-list-web.git
 cd todo-list-web
 ```
 
@@ -74,7 +74,7 @@ npm install -g pnpm
 pnpm install
 ```
 
-6. Create a .env file:
+6. Create a local .env file:
    Create a `.env` file in the root of the project with the following variables:
 
 ```bash
