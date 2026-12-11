@@ -12799,8 +12799,8 @@ packages:
       - uglify-js
 
   /websocket-driver@0.8.3:
-    resolution: {}
-    engines: {node: '>=0.8.0'}
+    resolution: {integrity: sha512-p8+UX0d2H+gKfbaHOhr201sNQ/+vmkCULSGqRJp5pOxzOG8KKGnbuzqDuhoPqnKNC/vgM1c0COdMKSTjasDNpA==}
+    engines: {node: '>=0.10.0'}
     dependencies:
       http-parser-js: 0.5.8
       safe-buffer: 5.2.1
