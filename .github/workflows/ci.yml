@@ -27,7 +27,7 @@ jobs:
 
       - name: Regenerate lockfile with the repository-pinned pnpm
         if: github.event_name == 'pull_request'
-        run: pnpm install --lockfile-only --no-frozen-lockfile
+        run: rm -f pnpm-lock.yaml && pnpm install --lockfile-only --no-frozen-lockfile
 
       - name: Commit regenerated lockfile
         if: github.event_name == 'pull_request'
